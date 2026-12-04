@@ -1,0 +1,10805 @@
+{
+  "name": "miners-cave",
+  "displayName": "miners-cave",
+  "icon": "PAPER",
+  "attached": {},
+  "entities": {},
+  "blocks": [
+    [
+      [
+        7,
+        -2,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        -2,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        -2,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        -2,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        -2,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        -2,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        -2,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        -2,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        -2,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        -2,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        -2,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        -2,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        -2,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        -2,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        -2,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        -2,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        -2,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        -2,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        -2,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        -2,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        -2,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        -2,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        -2,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        -2,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        -2,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        -2,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        -2,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        -2,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        -2,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        -2,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        -2,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        -2,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        -2,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        -2,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        -2,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        -2,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        -2,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        -2,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        -2,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        -2,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        -2,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        -2,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        -2,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        -2,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        -2,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        -2,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        -2,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        -2,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        -2,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        -2,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        -2,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        -2,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        -2,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        -2,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        -2,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        -2,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        -2,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        -2,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        -2,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        -2,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        -2,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        -2,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        -2,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        -2,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        -1,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        -1,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        -1,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        -1,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        -1,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        -1,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        -1,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        -1,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        -1,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        -1,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        -1,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        -1,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        -1,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        -1,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        -1,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        -1,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        -1,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        -1,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        -1,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        -1,
+        2
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        -1,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        -1,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        -1,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        -1,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        -1,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        -1,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        -1,
+        1
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        -1,
+        2
+      ],
+      {
+        "blockData": "minecraft:sand",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        -1,
+        3
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        -1,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        -1,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        -1,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        -1,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        -1,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        -1,
+        1
+      ],
+      {
+        "blockData": "minecraft:cobweb",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        -1,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        -1,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        -1,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        -1,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        -1,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        -1,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        -1,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        -1,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        -1,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        -1,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        -1,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        -1,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        -1,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        -1,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        -1,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        -1,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        -1,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        -1,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        -1,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        -1,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        -1,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        -1,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        -1,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        -1,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        -1,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        -1,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        -1,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        -1,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        -1,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        0,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        0,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        0,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        0,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        0,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        0,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        0,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        0,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        0,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        0,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        0,
+        1
+      ],
+      {
+        "blockData": "minecraft:cobblestone_stairs[facing=east,half=top,shape=straight,waterlogged=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        0,
+        2
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        0,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        0,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        0,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        0,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        0,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        0,
+        0
+      ],
+      {
+        "blockData": "minecraft:cobweb",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        0,
+        1
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        0,
+        2
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        0,
+        3
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        0,
+        4
+      ],
+      {
+        "blockData": "minecraft:cobweb",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        0,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        0,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        0,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        0,
+        0
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        0,
+        1
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        0,
+        2
+      ],
+      {
+        "blockData": "minecraft:sand",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        0,
+        3
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        0,
+        4
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        0,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        0,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        0,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        0,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        0,
+        1
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        0,
+        2
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        0,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        0,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        0,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        0,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        0,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        0,
+        0
+      ],
+      {
+        "blockData": "minecraft:coal_ore",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        0,
+        1
+      ],
+      {
+        "blockData": "minecraft:cobblestone_slab[type=top,waterlogged=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        0,
+        2
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        0,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        0,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        0,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        0,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        0,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        0,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        0,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        0,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        0,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        0,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        0,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        0,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        0,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        0,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        0,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        0,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        0,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        0,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        0,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        0,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        1,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        1,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        1,
+        1
+      ],
+      {
+        "blockData": "minecraft:cobblestone_stairs[facing=east,half=top,shape=straight,waterlogged=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        1,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        1,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        1,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        1,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        1,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        1,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        1,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        1,
+        1
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        1,
+        2
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        1,
+        3
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        1,
+        4
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        1,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        1,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        1,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        1,
+        0
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        1,
+        1
+      ],
+      {
+        "blockData": "minecraft:gravel",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        1,
+        2
+      ],
+      {
+        "blockData": "minecraft:gravel",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        1,
+        3
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        1,
+        4
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        1,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        1,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        1,
+        -1
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        1,
+        0
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        1,
+        1
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        1,
+        2
+      ],
+      {
+        "blockData": "minecraft:bedrock",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        1,
+        3
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        1,
+        4
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        1,
+        5
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        1,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        1,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        1,
+        0
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        1,
+        1
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        1,
+        2
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        1,
+        3
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        1,
+        4
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        1,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        1,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        1,
+        -1
+      ],
+      {
+        "blockData": "minecraft:coal_ore",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        1,
+        0
+      ],
+      {
+        "blockData": "minecraft:coal_ore",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        1,
+        1
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        1,
+        2
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        1,
+        3
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        1,
+        4
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        1,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        1,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        1,
+        -1
+      ],
+      {
+        "blockData": "minecraft:coal_ore",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        1,
+        0
+      ],
+      {
+        "blockData": "minecraft:coal_ore",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        1,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        1,
+        2
+      ],
+      {
+        "blockData": "minecraft:dirt",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        1,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        1,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        1,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        1,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        1,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        1,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        1,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        1,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        1,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        1,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        1,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        1,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        2,
+        -1
+      ],
+      {
+        "blockData": "minecraft:gravel",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        2,
+        0
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        2,
+        1
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        2,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        2,
+        3
+      ],
+      {
+        "blockData": "minecraft:lava[level=0]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        2,
+        4
+      ],
+      {
+        "blockData": "minecraft:lava[level=0]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        2,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        2,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        2,
+        -1
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        2,
+        0
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        2,
+        1
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        2,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        2,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        2,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        2,
+        5
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        2,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        2,
+        -1
+      ],
+      {
+        "blockData": "minecraft:gravel",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        2,
+        0
+      ],
+      {
+        "blockData": "minecraft:gravel",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        2,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        2,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        2,
+        3
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        2,
+        4
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        2,
+        5
+      ],
+      {
+        "blockData": "minecraft:sand",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        2,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        2,
+        -1
+      ],
+      {
+        "blockData": "minecraft:gravel",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        2,
+        0
+      ],
+      {
+        "blockData": "minecraft:gravel",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        2,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        2,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        2,
+        3
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        2,
+        4
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        2,
+        5
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        2,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        2,
+        -1
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        2,
+        0
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        2,
+        1
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        2,
+        2
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        2,
+        3
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        2,
+        4
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        2,
+        5
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        2,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        2,
+        -1
+      ],
+      {
+        "blockData": "minecraft:gravel",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        2,
+        0
+      ],
+      {
+        "blockData": "minecraft:gravel",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        2,
+        1
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        2,
+        2
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        2,
+        3
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        2,
+        4
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        2,
+        5
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        2,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        2,
+        -1
+      ],
+      {
+        "blockData": "minecraft:gravel",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        2,
+        0
+      ],
+      {
+        "blockData": "minecraft:gravel",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        2,
+        1
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        2,
+        2
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        2,
+        3
+      ],
+      {
+        "blockData": "minecraft:podzol[snowy=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        2,
+        4
+      ],
+      {
+        "blockData": "minecraft:water[level=1]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        2,
+        5
+      ],
+      {
+        "blockData": "minecraft:water[level=8]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        2,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        2,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        2,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        2,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        2,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        2,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        2,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        2,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        2,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        3,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        3,
+        0
+      ],
+      {
+        "blockData": "minecraft:brown_mushroom",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        3,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        3,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        3,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        3,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        3,
+        5
+      ],
+      {
+        "blockData": "minecraft:sand",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        3,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        3,
+        -1
+      ],
+      {
+        "blockData": "minecraft:brown_mushroom",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        3,
+        0
+      ],
+      {
+        "blockData": "minecraft:brown_mushroom",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        3,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        3,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        3,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        3,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        3,
+        5
+      ],
+      {
+        "blockData": "minecraft:sand",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        3,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        3,
+        -1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        3,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        3,
+        1
+      ],
+      {
+        "blockData": "minecraft:oak_sign[rotation=4,waterlogged=false]",
+        "signLines": [
+          "[spawn_here]",
+          "",
+          "",
+          ""
+        ],
+        "signLines2": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        3,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        3,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        3,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        3,
+        5
+      ],
+      {
+        "blockData": "minecraft:sand",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        3,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        3,
+        -1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        3,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        3,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        3,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        3,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        3,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        3,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        3,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        3,
+        -1
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        3,
+        0
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        3,
+        1
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        3,
+        2
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        3,
+        3
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        3,
+        4
+      ],
+      {
+        "blockData": "minecraft:red_mushroom",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        3,
+        5
+      ],
+      {
+        "blockData": "minecraft:red_mushroom",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        3,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        3,
+        -1
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        3,
+        0
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        3,
+        1
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        3,
+        2
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        3,
+        3
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        3,
+        4
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        3,
+        5
+      ],
+      {
+        "blockData": "minecraft:red_mushroom",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        3,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        3,
+        -1
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        3,
+        0
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        3,
+        1
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        3,
+        2
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        3,
+        3
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        3,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        3,
+        5
+      ],
+      {
+        "blockData": "minecraft:water[level=8]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        3,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        3,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        3,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        3,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        3,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        3,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        3,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        3,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        3,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        4,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        4,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        4,
+        1
+      ],
+      {
+        "blockData": "minecraft:oak_wall_sign[facing=east,waterlogged=false]",
+        "signLines": [
+          "[start]",
+          "",
+          "",
+          ""
+        ],
+        "signLines2": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        4,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        4,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        4,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        4,
+        5
+      ],
+      {
+        "blockData": "minecraft:sand",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        4,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        4,
+        -1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        4,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        4,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        4,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        4,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        4,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        4,
+        5
+      ],
+      {
+        "blockData": "minecraft:sand",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        4,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        4,
+        -1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        4,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        4,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        4,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        4,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        4,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        4,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        4,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        4,
+        -1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        4,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        4,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        4,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        4,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        4,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        4,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        4,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        4,
+        -1
+      ],
+      {
+        "blockData": "minecraft:oak_fence[east=false,north=true,south=false,waterlogged=false,west=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        4,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        4,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        4,
+        2
+      ],
+      {
+        "blockData": "minecraft:oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        4,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        4,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        4,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        4,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        4,
+        -1
+      ],
+      {
+        "blockData": "minecraft:rail[shape=north_south,waterlogged=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        4,
+        0
+      ],
+      {
+        "blockData": "minecraft:rail[shape=north_south,waterlogged=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        4,
+        1
+      ],
+      {
+        "blockData": "minecraft:rail[shape=north_south,waterlogged=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        4,
+        2
+      ],
+      {
+        "blockData": "minecraft:rail[shape=north_south,waterlogged=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        4,
+        3
+      ],
+      {
+        "blockData": "minecraft:rail[shape=north_south,waterlogged=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        4,
+        4
+      ],
+      {
+        "blockData": "minecraft:rail[shape=north_south,waterlogged=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        4,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        4,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        4,
+        -1
+      ],
+      {
+        "blockData": "minecraft:oak_fence[east=true,north=true,south=false,waterlogged=false,west=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        4,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        4,
+        1
+      ],
+      {
+        "blockData": "minecraft:chest[facing=west,type=single,waterlogged=false]",
+        "inventory": {
+          "0": "is:\n  ==: org.bukkit.inventory.ItemStack\n  DataVersion: 4903\n  id: minecraft:pumpkin\n  count: 1\n  schema_version: 1\n",
+          "1": "is:\n  ==: org.bukkit.inventory.ItemStack\n  DataVersion: 4903\n  id: minecraft:bone\n  count: 2\n  schema_version: 1\n",
+          "2": "is:\n  ==: org.bukkit.inventory.ItemStack\n  DataVersion: 4903\n  id: minecraft:mushroom_stew\n  count: 1\n  schema_version: 1\n",
+          "3": "is:\n  ==: org.bukkit.inventory.ItemStack\n  DataVersion: 4903\n  id: minecraft:ice\n  count: 2\n  schema_version: 1\n",
+          "4": "is:\n  ==: org.bukkit.inventory.ItemStack\n  DataVersion: 4903\n  id: minecraft:oak_sapling\n  count: 1\n  schema_version: 1\n",
+          "5": "is:\n  ==: org.bukkit.inventory.ItemStack\n  DataVersion: 4903\n  id: minecraft:beetroot_seeds\n  count: 1\n  schema_version: 1\n",
+          "6": "is:\n  ==: org.bukkit.inventory.ItemStack\n  DataVersion: 4903\n  id: minecraft:melon_slice\n  count: 1\n  schema_version: 1\n",
+          "7": "is:\n  ==: org.bukkit.inventory.ItemStack\n  DataVersion: 4903\n  id: minecraft:sugar_cane\n  count: 1\n  schema_version: 1\n",
+          "8": "is:\n  ==: org.bukkit.inventory.ItemStack\n  DataVersion: 4903\n  id: minecraft:cactus\n  count: 1\n  schema_version: 1\n"
+        },
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        4,
+        2
+      ],
+      {
+        "blockData": "minecraft:oak_fence[east=true,north=false,south=false,waterlogged=false,west=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        4,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        4,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        4,
+        5
+      ],
+      {
+        "blockData": "minecraft:water[level=1]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        4,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        4,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        4,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        4,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        4,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        4,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        4,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        4,
+        5
+      ],
+      {
+        "blockData": "minecraft:water[level=0]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        4,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        5,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        5,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        5,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        5,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        5,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        5,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        5,
+        5
+      ],
+      {
+        "blockData": "minecraft:sand",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        5,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        5,
+        -1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        5,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        5,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        5,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        5,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        5,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        5,
+        5
+      ],
+      {
+        "blockData": "minecraft:sand",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        5,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        5,
+        -1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        5,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        5,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        5,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        5,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        5,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        5,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        5,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        5,
+        -1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        5,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        5,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        5,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        5,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        5,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        5,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        5,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        5,
+        -1
+      ],
+      {
+        "blockData": "minecraft:oak_fence[east=false,north=true,south=false,waterlogged=false,west=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        5,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        5,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        5,
+        2
+      ],
+      {
+        "blockData": "minecraft:oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        5,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        5,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        5,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        5,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        5,
+        -1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        5,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        5,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        5,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        5,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        5,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        5,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        5,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        5,
+        -1
+      ],
+      {
+        "blockData": "minecraft:oak_fence[east=true,north=true,south=false,waterlogged=false,west=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        5,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        5,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        5,
+        2
+      ],
+      {
+        "blockData": "minecraft:oak_fence[east=true,north=false,south=false,waterlogged=false,west=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        5,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        5,
+        4
+      ],
+      {
+        "blockData": "minecraft:ladder[facing=west,waterlogged=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        5,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        5,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        5,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        5,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        5,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        5,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        5,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        5,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        5,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        5,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        6,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        6,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        6,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        6,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        6,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        6,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        6,
+        5
+      ],
+      {
+        "blockData": "minecraft:sand",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        6,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        6,
+        -1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        6,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        6,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        6,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        6,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        6,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        6,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        6,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        6,
+        -1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        6,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        6,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        6,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        6,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        6,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        6,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        6,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        6,
+        -1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        6,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        6,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        6,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        6,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        6,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        6,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        6,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        6,
+        -1
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        6,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        6,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        6,
+        2
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        6,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        6,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        6,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        6,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        6,
+        -1
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        6,
+        0
+      ],
+      {
+        "blockData": "minecraft:wall_torch[facing=south]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        6,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        6,
+        2
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        6,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        6,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        6,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        6,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        6,
+        -1
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        6,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        6,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        6,
+        2
+      ],
+      {
+        "blockData": "minecraft:oak_planks",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        6,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        6,
+        4
+      ],
+      {
+        "blockData": "minecraft:ladder[facing=west,waterlogged=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        6,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        6,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        6,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        6,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        6,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        6,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        6,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        6,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        6,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        6,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        7,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        7,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        7,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        7,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        7,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        7,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        7,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        7,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        7,
+        -1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        7,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        7,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        7,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        7,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        7,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        7,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        7,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        7,
+        -1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        7,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        7,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        7,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        7,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        7,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        7,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        7,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        7,
+        -1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        7,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        7,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        7,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        7,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        7,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        7,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        7,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        7,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        7,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        7,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        7,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        7,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        7,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        7,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        7,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        7,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        7,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        7,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        7,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        7,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        7,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        7,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        7,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        7,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        7,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        7,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        7,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        7,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        7,
+        4
+      ],
+      {
+        "blockData": "minecraft:ladder[facing=west,waterlogged=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        7,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        7,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        7,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        7,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        7,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        7,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        7,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        7,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        7,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        7,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        8,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        8,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        8,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        8,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        8,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        8,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        8,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        8,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        8,
+        -1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        8,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        8,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        8,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        8,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        8,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        8,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        8,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        8,
+        -1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        8,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        8,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        8,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        8,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        8,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        8,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        8,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        8,
+        -1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        8,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        8,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        8,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        8,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        8,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        8,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        8,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        8,
+        -1
+      ],
+      {
+        "blockData": "minecraft:iron_ore",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        8,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        8,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        8,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        8,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        8,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        8,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        8,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        8,
+        -1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        8,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        8,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        8,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        8,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        8,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        8,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        8,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        8,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        8,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        8,
+        1
+      ],
+      {
+        "blockData": "minecraft:ladder[facing=west,waterlogged=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        8,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        8,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        8,
+        4
+      ],
+      {
+        "blockData": "minecraft:ladder[facing=west,waterlogged=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        8,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        8,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        8,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        8,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        8,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        8,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        8,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        8,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        8,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        8,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        9,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        9,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        9,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        9,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        9,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        9,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        9,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        9,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        9,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        9,
+        0
+      ],
+      {
+        "blockData": "minecraft:iron_ore",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        9,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        9,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        9,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        9,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        9,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        9,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        9,
+        -1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        9,
+        0
+      ],
+      {
+        "blockData": "minecraft:iron_ore",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        9,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        9,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        9,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        9,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        9,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        9,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        9,
+        -1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        9,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        9,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        9,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        9,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        9,
+        4
+      ],
+      {
+        "blockData": "minecraft:iron_ore",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        9,
+        5
+      ],
+      {
+        "blockData": "minecraft:iron_ore",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        9,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        9,
+        -1
+      ],
+      {
+        "blockData": "minecraft:iron_ore",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        9,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        9,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        9,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        9,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        9,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        9,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        9,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        9,
+        -1
+      ],
+      {
+        "blockData": "minecraft:coal_ore",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        9,
+        0
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        9,
+        1
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        9,
+        2
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        9,
+        3
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        9,
+        4
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        9,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        9,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        9,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        9,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        9,
+        1
+      ],
+      {
+        "blockData": "minecraft:ladder[facing=west,waterlogged=false]",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        9,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        9,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        9,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        9,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        9,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        9,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        9,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        9,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        9,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        9,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        9,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        9,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        9,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        10,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        10,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        10,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        10,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        10,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        10,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        10,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        10,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        10,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        10,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        10,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        10,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        10,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        10,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        10,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        10,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        10,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        10,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        10,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        10,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        10,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        10,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        10,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        10,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        10,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        10,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        10,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        10,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        10,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        10,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        10,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        10,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        10,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        10,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        10,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        10,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        10,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        10,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        10,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        10,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        10,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        10,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        10,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        10,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        10,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        10,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        10,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        10,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        10,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        10,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        10,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        10,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        10,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        10,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        10,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        10,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        10,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        10,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        10,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        10,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        10,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        10,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        10,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        10,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        11,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        11,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        11,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        11,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        11,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        11,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        11,
+        5
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        7,
+        11,
+        6
+      ],
+      {
+        "blockData": "minecraft:air",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        11,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        11,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        11,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        11,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        11,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        11,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        11,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        8,
+        11,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        11,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        11,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        11,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        11,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        11,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        11,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        11,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        9,
+        11,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        11,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        11,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        11,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        11,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        11,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        11,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        11,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        10,
+        11,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        11,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        11,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        11,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        11,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        11,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        11,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        11,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        11,
+        11,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        11,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        11,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        11,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        11,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        11,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        11,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        11,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        12,
+        11,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        11,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        11,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        11,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        11,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        11,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        11,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        11,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        13,
+        11,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        11,
+        -1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        11,
+        0
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        11,
+        1
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        11,
+        2
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        11,
+        3
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        11,
+        4
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        11,
+        5
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ],
+    [
+      [
+        14,
+        11,
+        6
+      ],
+      {
+        "blockData": "minecraft:stone",
+        "glowingText": false,
+        "glowingText2": false
+      }
+    ]
+  ],
+  "xSize": 6,
+  "ySize": 12,
+  "zSize": 6,
+  "bedrock": [
+    10,
+    1,
+    2
+  ],
+  "sink": false
+}
