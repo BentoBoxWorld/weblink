@@ -64,15 +64,15 @@
       ],
       "license": "EPL-2.0"
     },
-    "bskyblock/classic": {
-      "displayName": "RevampedClassicIsland",
+    "caveblock/miners-cave": {
+      "displayName": "miners-cave",
       "description": [
-        "The good old classic skyblock island, but it looks better."
+        "mmmmmmmmmmmmmmmm"
       ],
-      "author": "Discord:1529174491387920633",
-      "authorLink": "https://discord.com/users/1529174491387920633",
+      "author": "Discord:511928429684326403",
+      "authorLink": "https://discord.com/users/511928429684326403",
       "tags": [
-        "overworld"
+        "cave"
       ],
       "license": "EPL-2.0"
     }
